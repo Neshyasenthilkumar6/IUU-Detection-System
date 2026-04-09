@@ -1,0 +1,30 @@
+# Data handling
+pandas
+numpy
+
+# Geospatial processing
+geopandas
+shapely
+fiona
+pyproj
+rasterio
+
+# Image processing (for SAR)
+opencv-python
+scikit-image
+
+# Machine Learning / Anomaly Detection
+scikit-learn
+tensorflow
+keras
+xgboost
+
+# Visualization
+matplotlib
+seaborn
+folium
+keplergl
+
+# Utilities
+pyyaml
+tqdm
